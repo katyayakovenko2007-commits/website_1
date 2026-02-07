@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Яковенко Екатерина Валерьевна - Педагог</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --primary-color: #800020; /* Бордовый */
+            --secondary-color: #f8f1f1; /* Светло-бежевый */
+            --accent-color: #d4af37; /* Золотой акцент */
+            --text-dark: #333;
+            --text-light: #fff;
+            --shadow: 0 4px 12px rgba(128, 0, 32, 0.1);
+            --transition: all 0.3s ease;
+        }
+        
+        body {
+            background-color: var(--secondary-color);
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23800020' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        
+        /* Шапка сайта */
+        header {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #600018 100%);
+            color: var(--text-light);
+            padding: 25px 0;
+            text-align: center;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffffff' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0.1;
+        }
+        
+        .header-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+        
+        /* Навигация */
+        nav {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 15px rgba(128, 0, 32, 0.1);
+            border-bottom: 3px solid var(--primary-color);
+        }
+        
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+        }
+        
+        .nav-btn {
+            background: none;
+            border: none;
+            color: var(--primary-color);
+            padding: 18px 30px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .nav-btn i {
+            font-size: 20px;
+        }
+        
+        .nav-btn:hover {
+            background-color: rgba(128, 0, 32, 0.05);
+            color: var(--primary-color);
+        }
+        
+        .nav-btn.active {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .nav-btn.active::after {
+            content: "";
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background-color: var(--accent-color);
+        }
+        
+        /* Основной контент */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.6s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(15px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .tab-content.active {
+            display: block;
+        }
+        
+        /* Стили для карточек */
+        .card {
+            background-color: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            margin-bottom: 30px;
+            border-left: 5px solid var(--primary-color);
+            transition: var(--transition);
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(128, 0, 32, 0.15);
+        }
+        
+        .card-title {
+            color: var(--primary-color);
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .card-title i {
+            color: var(--accent-color);
+        }
+        
+        /* Профиль */
+        .profile-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            align-items: flex-start;
+        }
+        
+        .profile-photo-container {
+            flex: 0 0 300px;
+            text-align: center;
+        }
+        
+        .profile-photo {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 8px solid white;
+            box-shadow: 0 0 0 3px var(--primary-color), 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .profile-info {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .highlight {
+            background-color: rgba(128, 0, 32, 0.08);
+            padding: 15px 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 4px solid var(--accent-color);
+        }
+        
+        /* Хобби и волонтерство */
+        .hobbies-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+        
+        .hobby-card {
+            background: linear-gradient(145deg, white, #f8f1f1);
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: var(--transition);
+        }
+        
+        .hobby-card:hover {
+            transform: translateY(-8px);
+        }
+        
+        .hobby-icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        
+        /* Дидактические материалы */
+        .materials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+        
+        .material-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .material-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(128, 0, 32, 0.15);
+        }
+        
+        .material-img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-bottom: 3px solid var(--primary-color);
+        }
+        
+        .material-content {
+            padding: 20px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .material-title {
+            color: var(--primary-color);
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 15px;
+            transition: var(--transition);
+            text-align: center;
+            border: 2px solid var(--primary-color);
+        }
+        
+        .btn:hover {
+            background-color: white;
+            color: var(--primary-color);
+        }
+        
+        .btn-outline {
+            background-color: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+        
+        .btn-outline:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        /* Достижения */
+        .achievements-list {
+            list-style: none;
+        }
+        
+        .achievements-list li {
+            padding: 20px;
+            margin-bottom: 15px;
+            background-color: rgba(255, 255, 255, 0.7);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            border-left: 4px solid var(--accent-color);
+        }
+        
+        .achievement-icon {
+            color: var(--accent-color);
+            font-size: 1.8rem;
+            flex-shrink: 0;
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+        }
+        
+        .gallery-item {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            height: 200px;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .gallery-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        /* Подвал */
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .social-link {
+            color: white;
+            font-size: 1.5rem;
+            transition: var(--transition);
+        }
+        
+        .social-link:hover {
+            color: var(--accent-color);
+            transform: translateY(-5px);
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 992px) {
+            .profile-section {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            
+            .profile-photo-container {
+                flex: 0 0 auto;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-direction: column;
+            }
+            
+            .nav-btn {
+                justify-content: center;
+                padding: 15px;
+            }
+            
+            .materials-grid, .hobbies-container {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+        
+        /* Декоративные элементы */
+        .accent-line {
+            height: 4px;
+            width: 80px;
+            background: linear-gradient(to right, var(--primary-color), var(--accent-color));
+            margin: 15px 0 25px;
+            border-radius: 2px;
+        }
+        
+        .section-divider {
+            height: 2px;
+            background: linear-gradient(to right, transparent, var(--primary-color), transparent);
+            margin: 40px 0;
+        }
+        
+        .badge {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: var(--primary-color);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header>
+        <div class="header-content">
+            <h1>Яковенко Екатерина Валерьевна</h1>
+            <p class="subtitle">Преподаватель русского языка и литературы</p>
+            <p class="subtitle">Студентка НГПУ им. Козьмы Минина</p>
+        </div>
+    </header>
+    
+    <!-- Навигация -->
+    <nav>
+        <div class="nav-container">
+            <button class="nav-btn active" data-tab="profile">
+                <i class="fas fa-user-circle"></i> Визитная карточка
+            </button>
+            <button class="nav-btn" data-tab="materials">
+                <i class="fas fa-book-open"></i> Дидактические материалы
+            </button>
+            <button class="nav-btn" data-tab="achievements">
+                <i class="fas fa-trophy"></i> Научная деятельность
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Основной контент -->
+    <div class="container">
+        <!-- Визитная карточка -->
+        <section id="profile" class="tab-content active">
+            <div class="card">
+                <h2 class="card-title"><i class="fas fa-id-card"></i> Визитная карточка</h2>
+                <div class="accent-line"></div>
+                
+                <div class="profile-section">
+                    <div class="profile-photo-container">
+                        <!-- Вставьте свою фотографию с названием ekaterina-profile.jpg -->
+                        <img src="photos/ekaterina-profile.jpg" alt="Яковенко Екатерина Валерьевна" class="profile-photo">
+                        <div style="margin-top: 20px;">
+                            <span class="badge">Русский язык</span>
+                            <span class="badge">Литература</span>
+                            <span class="badge">Педагог</span>
+                        </div>
+                    </div>
+                    
+                    <div class="profile-info">
+                        <h3 style="color: var(--primary-color); margin-bottom: 15px;">Обо мне</h3>
+                        <p>Здравствуйте! Меня зовут Яковенко Екатерина Валерьевна. Я студентка 1-го курса Нижегородского государственного педагогического университета имени Козьмы Минина и начинающий преподаватель русского языка и литературы.</p>
+                        
+                        <div class="highlight">
+                            <p><strong>Место рождения:</strong> Нижний Новгород</p>
+                            <p><strong>Образование:</strong> НГПУ им. Козьмы Минина, факультет филологии</p>
+                            <p><strong>Специализация:</strong> Русский язык и литература</p>
+                        </div>
+                        
+                        <p>Уже сейчас я активно готовлюсь к педагогической деятельности, разрабатываю методические материалы и стремлюсь сделать изучение русского языка и литературы увлекательным и доступным для каждого ученика.</p>
+                        
+                        <h3 style="color: var(--primary-color); margin: 25px 0 15px;">Мои увлечения</h3>
+                        
+                        <div class="hobbies-container">
+                            <div class="hobby-card">
+                                <div class="hobby-icon">
+                                    <i class="fas fa-camera-retro"></i>
+                                </div>
+                                <h4>Непрофессиональная фотография</h4>
+                                <p>Люблю запечатлевать красивые моменты, архитектуру Нижнего Новгорода и природу. Фотография помогает мне видеть прекрасное в обыденном.</p>
+                            </div>
+                            
+                            <div class="hobby-card">
+                                <div class="hobby-icon">
+                                    <i class="fas fa-book-reader"></i>
+                                </div>
+                                <h4>Чтение</h4>
+                                <p>Изучаю классическую и современную литературу, анализирую произведения с точки зрения будущего педагога.</p>
+                            </div>
+                            
+                            <div class="hobby-card">
+                                <div class="hobby-icon">
+                                    <i class="fas fa-hands-helping"></i>
+                                </div>
+                                <h4>Волонтерство</h4>
+                                <p>Участвую в образовательных проектах, помогаю школьникам с подготовкой к экзаменам, организую литературные вечера.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Примеры фотографий хобби -->
+                        <div class="gallery" style="margin-top: 30px;">
+                            <div class="gallery-item">
+                                <img src="photos/hobby-photo1.jpg" alt="Фотография увлечение 1" class="gallery-img">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="photos/hobby-photo2.jpg" alt="Фотография увлечение 2" class="gallery-img">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="photos/hobby-photo3.jpg" alt="Фотография увлечение 3" class="gallery-img">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="photos/hobby-photo4.jpg" alt="Фотография увлечение 4" class="gallery-img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Дидактические материалы -->
+        <section id="materials" class="tab-content">
+            <div class="card">
+                <h2 class="card-title"><i class="fas fa-book-open"></i> Дидактические материалы</h2>
+                <div class="accent-line"></div>
+                <p>В этом разделе представлены разработанные мной методические материалы для уроков русского языка и литературы. Все материалы можно скачать и использовать в учебном процессе.</p>
+                
+                <div class="materials-grid">
+                    <div class="material-card">
+                        <img src="materials/scenarii-urokov.jpg" alt="Сценарий урока" class="material-img">
+                        <div class="material-content">
+                            <h3 class="material-title">Сценарии уроков</h3>
+                            <p>Разработанные планы уроков по русскому языку и литературе с учетом современных образовательных стандартов.</p>
+                            <a href="documents/scenarii-urokov.pdf" class="btn">Скачать (PDF)</a>
+                        </div>
+                    </div>
+                    
+                    <div class="material-card">
+                        <img src="materials/rabochie-listy.jpg" alt="Рабочие листы" class="material-img">
+                        <div class="material-content">
+                            <h3 class="material-title">Рабочие листы</h3>
+                            <p>Индивидуальные и групповые задания для учащихся разного уровня подготовки по различным темам.</p>
+                            <a href="documents/rabochie-listy.docx" class="btn">Скачать (DOCX)</a>
+                        </div>
+                    </div>
+                    
+                    <div class="material-card">
+                        <img src="materials/prezentacii.jpg" alt="Презентации" class="material-img">
+                        <div class="material-content">
+                            <h3 class="material-title">Презентации</h3>
+                            <p>Наглядные презентации к урокам по творчеству русских писателей и поэтов.</p>
+                            <a href="documents/prezentacii.pptx" class="btn">Скачать (PPTX)</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="section-divider"></div>
+                
+                <h3 style="color: var(--primary-color); margin-bottom: 20px;">Полезные ресурсы для педагогов</h3>
+                <div style="display: flex; flex-wrap: wrap; gap: 15px;">
+                    <a href="https://edu.gov.ru/" class="btn btn-outline" target="_blank">Минпросвещения России</a>
+                    <a href="https://fipi.ru/" class="btn btn-outline" target="_blank">ФИПИ</a>
+                    <a href="https://resh.edu.ru/" class="btn btn-outline" target="_blank">Российская электронная школа</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Научная деятельность -->
+        <section id="achievements" class="tab-content">
+            <div class="card">
+                <h2 class="card-title"><i class="fas fa-trophy"></i> Научная деятельность и достижения</h2>
+                <div class="accent-line"></div>
+                
+                <h3 style="color: var(--primary-color); margin-bottom: 20px;">Мои достижения</h3>
+                
+                <ul class="achievements-list">
+                    <li>
+                        <div class="achievement-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <div>
+                            <h4>Золотая медаль</h4>
+                            <p>Выпускница МБОУ "Школа №115" города Нижний Новгород с золотой медалью за особые успехи в учении.</p>
+                        </div>
+                    </li>
+                    
+                    <li>
+                        <div class="achievement-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div>
+                            <h4>Диплом призёра районного этапа</h4>
+                            <p>Диплом призёра районного этапа олимпиады по русскому языку и литературе.</p>
+                        </div>
+                    </li>
+                    
+                    <li>
+                        <div class="achievement-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div>
+                            <h4>Поступление в НГПУ им. Козьмы Минина</h4>
+                            <p>Успешное поступление на бюджетное место в престижный педагогический университет.</p>
+                        </div>
+                    </li>
+                </ul>
+                
+                <div class="section-divider"></div>
+                
+                <h3 style="color: var(--primary-color); margin-bottom: 20px;">Грамоты и награды</h3>
+                
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <img src="achievements/zolotaya-medal.jpg" alt="Золотая медаль" class="gallery-img">
+                    </div>
+                    
+                    <div class="gallery-item">
+                        <img src="achievements/diplom-raion.jpg" alt="Диплом районного этапа" class="gallery-img">
+                    </div>
+                </div>
+                
+                <div class="section-divider"></div>
+                
+                <h3 style="color: var(--primary-color); margin-bottom: 20px;">Научные исследования</h3>
+                <p>В настоящее время я занимаюсь исследованием эффективности использования интерактивных методов обучения на уроках литературы в средней школе. Основные направления исследования:</p>
+                
+                <ul class="achievements-list" style="margin-top: 20px;">
+                    <li>
+                        <div class="achievement-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <div>
+                            <h4>Цифровизация образования</h4>
+                            <p>Изучаю возможности использования цифровых платформ и приложений для повышения интереса к литературе.</p>
+                        </div>
+                    </li>
+                    
+                    <li>
+                        <div class="achievement-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div>
+                            <h4>Интерактивные методики</h4>
+                            <p>Разрабатываю и апробирую интерактивные форматы уроков: литературные квесты, дискуссионные клубы, театральные постановки.</p>
+                        </div>
+                    </li>
+                </ul>
+                
+                <div class="section-divider"></div>
+                
+                <h3 style="color: var(--primary-color); margin-bottom: 20px;">Ссылки на мои работы</h3>
+                <div style="display: flex; flex-wrap: wrap; gap: 15px;">
+                    <a href="documents/nauchnaya-statya.pdf" class="btn btn-outline">Научная статья (PDF)</a>
+                    <a href="documents/issledovanie.docx" class="btn btn-outline">Исследование (DOCX)</a>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <!-- Подвал сайта -->
+    <footer>
+        <div class="footer-content">
+            <h3>Яковенко Екатерина Валерьевна</h3>
+            <p>Преподаватель русского языка и литературы</p>
+            
+            <div class="social-links">
+                <a href="https://vk.com/meowqvx2" class="social-link">
+                    <i class="fab fa-vk"></i>
+                </a>
+                <a href="https://t.me/meowqvx" class="social-link">
+                    <i class="fab fa-telegram"></i>
+                </a>
+            </div>
+            
+            <p>Студентка НГПУ им. Козьмы Минина | Нижний Новгород</p>
+            <p style="margin-top: 20px; font-size: 0.9rem; opacity: 0.8;">© 2026 Все права защищены</p>
+        </div>
+    </footer>
+
+    <script>
+        // Переключение между вкладками
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabButtons = document.querySelectorAll('.nav-btn');
+            const tabContents = document.querySelectorAll('.tab-content');
+            
+            tabButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Убираем активный класс у всех кнопок и вкладок
+                    tabButtons.forEach(btn => btn.classList.remove('active'));
+                    tabContents.forEach(content => content.classList.remove('active'));
+                    
+                    // Добавляем активный класс к нажатой кнопке
+                    button.classList.add('active');
+                    
+                    // Показываем соответствующую вкладку
+                    const tabId = button.getAttribute('data-tab');
+                    document.getElementById(tabId).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
